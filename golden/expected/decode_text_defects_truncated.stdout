@@ -1,0 +1,5 @@
+text: (not decoded)
+patches: 33, patch width: 16.0 px, data symbols: 24, checksum: fail
+light: white ratio 1.27, low-confidence patches: 0
+DEC004 error: White reference is too dark near patch 24.
+DEC005 error: Length does not fit the strip: 88 bits needed, 72 bits available.

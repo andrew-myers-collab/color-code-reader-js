@@ -1,0 +1,10 @@
+{
+  "text": "HELLO",
+  "ok": true,
+  "patches": 40,
+  "patch_width": 16.0,
+  "symbols": 30,
+  "checksum": "ok",
+  "white_ratio": 1.0,
+  "findings": []
+}

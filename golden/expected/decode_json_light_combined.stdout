@@ -1,0 +1,17 @@
+{
+  "text": "HELLO, WORLD",
+  "ok": true,
+  "patches": 60,
+  "patch_width": 20.0,
+  "symbols": 48,
+  "checksum": "ok",
+  "white_ratio": 2.21,
+  "findings": [
+    {
+      "id": "DEC011",
+      "severity": "warning",
+      "message": "Strong uneven light: white ratio 2.21.",
+      "patch": null
+    }
+  ]
+}

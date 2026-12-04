@@ -1,0 +1,17 @@
+{
+  "text": null,
+  "ok": false,
+  "patches": 40,
+  "patch_width": 16.0,
+  "symbols": 30,
+  "checksum": "fail",
+  "white_ratio": 1.0,
+  "findings": [
+    {
+      "id": "DEC006",
+      "severity": "error",
+      "message": "Checksum does not match.",
+      "patch": null
+    }
+  ]
+}

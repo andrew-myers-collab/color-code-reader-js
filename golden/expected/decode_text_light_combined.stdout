@@ -1,0 +1,4 @@
+text: HELLO, WORLD
+patches: 60, patch width: 20.0 px, data symbols: 48, checksum: ok
+light: white ratio 2.21, low-confidence patches: 0
+DEC011 warning: Strong uneven light: white ratio 2.21.

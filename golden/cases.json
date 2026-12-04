@@ -1,0 +1,786 @@
+[
+ {
+  "name": "decode_json_clean_hello",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/hello.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_clean_hello.stdout"
+ },
+ {
+  "name": "decode_text_clean_hello",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/hello.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_clean_hello.stdout"
+ },
+ {
+  "name": "decode_speak_clean_hello",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/hello.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_clean_hello.stdout"
+ },
+ {
+  "name": "decode_json_clean_hello",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/hello.ppm",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_clean_hello.stdout"
+ },
+ {
+  "name": "decode_text_clean_hello",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/hello.ppm"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_clean_hello.stdout"
+ },
+ {
+  "name": "decode_speak_clean_hello",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/hello.ppm",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_clean_hello.stdout"
+ },
+ {
+  "name": "decode_json_clean_unicode",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/unicode.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_clean_unicode.stdout"
+ },
+ {
+  "name": "decode_text_clean_unicode",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/unicode.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_clean_unicode.stdout"
+ },
+ {
+  "name": "decode_speak_clean_unicode",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/clean/unicode.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_clean_unicode.stdout"
+ },
+ {
+  "name": "decode_json_defects_badchunk",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/badchunk.png",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_json_defects_badchunk.stdout"
+ },
+ {
+  "name": "decode_text_defects_badchunk",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/badchunk.png"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_text_defects_badchunk.stdout"
+ },
+ {
+  "name": "decode_speak_defects_badchunk",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/badchunk.png",
+   "--speak"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_speak_defects_badchunk.stdout"
+ },
+ {
+  "name": "decode_json_defects_badutf8",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/badutf8.png",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_json_defects_badutf8.stdout"
+ },
+ {
+  "name": "decode_text_defects_badutf8",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/badutf8.png"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_text_defects_badutf8.stdout"
+ },
+ {
+  "name": "decode_speak_defects_badutf8",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/badutf8.png",
+   "--speak"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_speak_defects_badutf8.stdout"
+ },
+ {
+  "name": "decode_json_defects_dark",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/dark.png",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_json_defects_dark.stdout"
+ },
+ {
+  "name": "decode_text_defects_dark",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/dark.png"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_text_defects_dark.stdout"
+ },
+ {
+  "name": "decode_speak_defects_dark",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/dark.png",
+   "--speak"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_speak_defects_dark.stdout"
+ },
+ {
+  "name": "decode_json_defects_flip",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/flip.png",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_json_defects_flip.stdout"
+ },
+ {
+  "name": "decode_text_defects_flip",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/flip.png"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_text_defects_flip.stdout"
+ },
+ {
+  "name": "decode_speak_defects_flip",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/flip.png",
+   "--speak"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_speak_defects_flip.stdout"
+ },
+ {
+  "name": "decode_json_defects_lowconf",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/lowconf.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_defects_lowconf.stdout"
+ },
+ {
+  "name": "decode_text_defects_lowconf",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/lowconf.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_defects_lowconf.stdout"
+ },
+ {
+  "name": "decode_speak_defects_lowconf",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/lowconf.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_defects_lowconf.stdout"
+ },
+ {
+  "name": "decode_json_defects_notpng",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/notpng.png",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_json_defects_notpng.stdout"
+ },
+ {
+  "name": "decode_text_defects_notpng",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/notpng.png"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_text_defects_notpng.stdout"
+ },
+ {
+  "name": "decode_speak_defects_notpng",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/notpng.png",
+   "--speak"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_speak_defects_notpng.stdout"
+ },
+ {
+  "name": "decode_json_defects_truncated",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/truncated.png",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_json_defects_truncated.stdout"
+ },
+ {
+  "name": "decode_text_defects_truncated",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/truncated.png"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_text_defects_truncated.stdout"
+ },
+ {
+  "name": "decode_speak_defects_truncated",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/defects/truncated.png",
+   "--speak"
+  ],
+  "exit": 1,
+  "stdout": "expected/decode_speak_defects_truncated.stdout"
+ },
+ {
+  "name": "decode_json_light_cast",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/cast.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_light_cast.stdout"
+ },
+ {
+  "name": "decode_text_light_cast",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/cast.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_light_cast.stdout"
+ },
+ {
+  "name": "decode_speak_light_cast",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/cast.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_light_cast.stdout"
+ },
+ {
+  "name": "decode_json_light_combined",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/combined.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_light_combined.stdout"
+ },
+ {
+  "name": "decode_text_light_combined",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/combined.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_light_combined.stdout"
+ },
+ {
+  "name": "decode_speak_light_combined",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/combined.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_light_combined.stdout"
+ },
+ {
+  "name": "decode_json_light_gradient",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/gradient.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_light_gradient.stdout"
+ },
+ {
+  "name": "decode_text_light_gradient",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/gradient.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_light_gradient.stdout"
+ },
+ {
+  "name": "decode_speak_light_gradient",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/gradient.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_light_gradient.stdout"
+ },
+ {
+  "name": "decode_json_light_noise",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/noise.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_light_noise.stdout"
+ },
+ {
+  "name": "decode_text_light_noise",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/noise.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_light_noise.stdout"
+ },
+ {
+  "name": "decode_speak_light_noise",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/noise.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_light_noise.stdout"
+ },
+ {
+  "name": "decode_json_light_offset",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/offset.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_light_offset.stdout"
+ },
+ {
+  "name": "decode_text_light_offset",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/offset.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_light_offset.stdout"
+ },
+ {
+  "name": "decode_speak_light_offset",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/offset.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_light_offset.stdout"
+ },
+ {
+  "name": "decode_json_light_scaled",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/scaled.png",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_json_light_scaled.stdout"
+ },
+ {
+  "name": "decode_text_light_scaled",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/scaled.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_text_light_scaled.stdout"
+ },
+ {
+  "name": "decode_speak_light_scaled",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "decode",
+   "samples/light/scaled.png",
+   "--speak"
+  ],
+  "exit": 0,
+  "stdout": "expected/decode_speak_light_scaled.stdout"
+ },
+ {
+  "name": "inspect_clean_hello",
+  "group": "clean",
+  "cwd": "root",
+  "args": [
+   "inspect",
+   "samples/clean/hello.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/inspect_clean_hello.stdout"
+ },
+ {
+  "name": "inspect_light_gradient",
+  "group": "light",
+  "cwd": "root",
+  "args": [
+   "inspect",
+   "samples/light/gradient.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/inspect_light_gradient.stdout"
+ },
+ {
+  "name": "inspect_defects_lowconf",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "inspect",
+   "samples/defects/lowconf.png"
+  ],
+  "exit": 0,
+  "stdout": "expected/inspect_defects_lowconf.stdout"
+ },
+ {
+  "name": "inspect_defects_dark",
+  "group": "defects",
+  "cwd": "root",
+  "args": [
+   "inspect",
+   "samples/defects/dark.png"
+  ],
+  "exit": 1,
+  "stdout": "expected/inspect_defects_dark.stdout"
+ },
+ {
+  "name": "demo",
+  "group": "demo",
+  "cwd": "root",
+  "args": [
+   "demo"
+  ],
+  "exit": 0,
+  "stdout": "expected/demo.stdout"
+ },
+ {
+  "name": "encode_hello",
+  "group": "encode",
+  "cwd": "tmp",
+  "args": [
+   "encode",
+   "HELLO",
+   "--out",
+   "o.ppm"
+  ],
+  "exit": 0,
+  "stdout": "expected/encode_hello.stdout",
+  "outputs": {
+   "o.ppm": "expected/encode_hello__o.ppm"
+  }
+ },
+ {
+  "name": "encode_unicode_patch8",
+  "group": "encode",
+  "cwd": "tmp",
+  "args": [
+   "encode",
+   "Room 4B - Caf\u00e9 \u2713",
+   "--out",
+   "o.ppm",
+   "--patch",
+   "8"
+  ],
+  "exit": 0,
+  "stdout": "expected/encode_unicode_patch8.stdout",
+  "outputs": {
+   "o.ppm": "expected/encode_unicode_patch8__o.ppm"
+  }
+ },
+ {
+  "name": "encode_empty",
+  "group": "encode",
+  "cwd": "tmp",
+  "args": [
+   "encode",
+   "",
+   "--out",
+   "o.ppm",
+   "--patch",
+   "4"
+  ],
+  "exit": 0,
+  "stdout": "expected/encode_empty.stdout",
+  "outputs": {
+   "o.ppm": "expected/encode_empty__o.ppm"
+  }
+ },
+ {
+  "name": "encode_too_long",
+  "group": "encode",
+  "cwd": "tmp",
+  "args": [
+   "encode",
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "--out",
+   "o.ppm"
+  ],
+  "exit": 1,
+  "stdout": "expected/encode_too_long.stdout",
+  "stderr_nonempty": true
+ },
+ {
+  "name": "degrade_noise",
+  "group": "degrade",
+  "cwd": "tmp",
+  "args": [
+   "degrade",
+   "hello.ppm",
+   "--out",
+   "o.ppm",
+   "--noise",
+   "20",
+   "--seed",
+   "7"
+  ],
+  "exit": 0,
+  "stdout": "expected/degrade_noise.stdout",
+  "outputs": {
+   "o.ppm": "expected/degrade_noise__o.ppm"
+  }
+ },
+ {
+  "name": "degrade_gradient_cast",
+  "group": "degrade",
+  "cwd": "tmp",
+  "args": [
+   "degrade",
+   "hello.ppm",
+   "--out",
+   "o.ppm",
+   "--gain-from",
+   "1.0",
+   "--gain-to",
+   "0.35",
+   "--cast",
+   "1,0.8,0.6",
+   "--offset",
+   "10.5"
+  ],
+  "exit": 0,
+  "stdout": "expected/degrade_gradient_cast.stdout",
+  "outputs": {
+   "o.ppm": "expected/degrade_gradient_cast__o.ppm"
+  }
+ },
+ {
+  "name": "degrade_scale_noise_seed_big",
+  "group": "degrade",
+  "cwd": "tmp",
+  "args": [
+   "degrade",
+   "hello.ppm",
+   "--out",
+   "o.ppm",
+   "--scale",
+   "1.25",
+   "--noise",
+   "300",
+   "--seed",
+   "123456789012345"
+  ],
+  "exit": 0,
+  "stdout": "expected/degrade_scale_noise_seed_big.stdout",
+  "outputs": {
+   "o.ppm": "expected/degrade_scale_noise_seed_big__o.ppm"
+  }
+ },
+ {
+  "name": "degrade_offset",
+  "group": "degrade",
+  "cwd": "tmp",
+  "args": [
+   "degrade",
+   "hello.ppm",
+   "--out",
+   "o.ppm",
+   "--offset",
+   "40",
+   "--gain-from",
+   "0.8",
+   "--gain-to",
+   "0.8"
+  ],
+  "exit": 0,
+  "stdout": "expected/degrade_offset.stdout",
+  "outputs": {
+   "o.ppm": "expected/degrade_offset__o.ppm"
+  }
+ }
+]

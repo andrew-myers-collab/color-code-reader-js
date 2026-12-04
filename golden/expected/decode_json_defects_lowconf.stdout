@@ -1,0 +1,17 @@
+{
+  "text": "HELLO",
+  "ok": true,
+  "patches": 40,
+  "patch_width": 16.0,
+  "symbols": 30,
+  "checksum": "ok",
+  "white_ratio": 1.0,
+  "findings": [
+    {
+      "id": "DEC010",
+      "severity": "warning",
+      "message": "Low confidence at patch 18 (margin 0.11).",
+      "patch": 18
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+text: HELLO
+patches: 40, patch width: 16.0 px, data symbols: 30, checksum: ok
+light: white ratio 1.00, low-confidence patches: 1
+DEC010 warning: Low confidence at patch 18 (margin 0.11).

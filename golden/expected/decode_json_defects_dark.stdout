@@ -1,0 +1,17 @@
+{
+  "text": null,
+  "ok": false,
+  "patches": null,
+  "patch_width": null,
+  "symbols": null,
+  "checksum": "fail",
+  "white_ratio": null,
+  "findings": [
+    {
+      "id": "DEC002",
+      "severity": "error",
+      "message": "Not enough contrast at the start of the strip.",
+      "patch": null
+    }
+  ]
+}

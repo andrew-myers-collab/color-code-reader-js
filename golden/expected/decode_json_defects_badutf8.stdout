@@ -1,0 +1,17 @@
+{
+  "text": null,
+  "ok": false,
+  "patches": 31,
+  "patch_width": 16.0,
+  "symbols": 22,
+  "checksum": "ok",
+  "white_ratio": 1.0,
+  "findings": [
+    {
+      "id": "DEC007",
+      "severity": "error",
+      "message": "Payload is not valid UTF-8.",
+      "patch": null
+    }
+  ]
+}

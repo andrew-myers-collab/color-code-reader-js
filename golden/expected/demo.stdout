@@ -1,0 +1,10 @@
+samples/clean/hello.png  OK  "HELLO"  white ratio 1.00  low-confidence 0
+samples/clean/hello.ppm  OK  "HELLO"  white ratio 1.00  low-confidence 0
+samples/clean/unicode.png  OK  "Room 4B - Café ✓"  white ratio 1.00  low-confidence 0
+samples/light/cast.png  OK  "HELLO, WORLD"  white ratio 1.00  low-confidence 0
+samples/light/combined.png  OK  "HELLO, WORLD"  white ratio 2.21  low-confidence 0
+samples/light/gradient.png  OK  "HELLO, WORLD"  white ratio 2.80  low-confidence 0
+samples/light/noise.png  OK  "HELLO, WORLD"  white ratio 1.01  low-confidence 0
+samples/light/offset.png  OK  "HELLO, WORLD"  white ratio 1.00  low-confidence 0
+samples/light/scaled.png  OK  "HELLO, WORLD"  white ratio 1.00  low-confidence 0
+9 of 9 read

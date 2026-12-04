@@ -1,0 +1,17 @@
+{
+  "text": null,
+  "ok": false,
+  "patches": null,
+  "patch_width": null,
+  "symbols": null,
+  "checksum": "fail",
+  "white_ratio": null,
+  "findings": [
+    {
+      "id": "DEC001",
+      "severity": "error",
+      "message": "Image cannot be read: bad CRC in PNG chunk IDAT.",
+      "patch": null
+    }
+  ]
+}

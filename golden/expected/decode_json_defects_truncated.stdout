@@ -1,0 +1,23 @@
+{
+  "text": null,
+  "ok": false,
+  "patches": 33,
+  "patch_width": 16.0,
+  "symbols": 24,
+  "checksum": "fail",
+  "white_ratio": 1.27,
+  "findings": [
+    {
+      "id": "DEC004",
+      "severity": "error",
+      "message": "White reference is too dark near patch 24.",
+      "patch": 24
+    },
+    {
+      "id": "DEC005",
+      "severity": "error",
+      "message": "Length does not fit the strip: 88 bits needed, 72 bits available.",
+      "patch": null
+    }
+  ]
+}
