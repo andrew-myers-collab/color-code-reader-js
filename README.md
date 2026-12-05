@@ -1,5 +1,7 @@
 # color-code-reader-js
 
+[![ci](https://github.com/andrew-myers-collab/color-code-reader-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/color-code-reader-js/actions/workflows/ci.yml)
+
 Short text such as a shelf tag or a room label is hard to read for a person with low vision. A printed strip of large color patches is easier for a camera than small print. This tool encodes text as a horizontal strip of eight-color patches with white and black reference patches. It decodes the strip from a PNG or PPM image, corrects uneven light, and prints the text as plain lines that a screen reader can speak. This is a JavaScript port (Node 22, no dependencies) of the Python tool `color-code-reader`. It follows the same rules, check IDs, rounding, and exit codes.
 
 ## Quick start
